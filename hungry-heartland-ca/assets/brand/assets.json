@@ -1,0 +1,10 @@
+{
+  "generated": "by tools/build-brand-assets.mjs from the originals in /brand",
+  "logoAspectRatio": 2.9507,
+  "logoRevealVideo": {
+    "width": 1440,
+    "height": 580,
+    "durationSeconds": 5,
+    "background": "#000000"
+  }
+}

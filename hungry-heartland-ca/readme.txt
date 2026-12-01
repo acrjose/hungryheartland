@@ -1,0 +1,109 @@
+=== Hungry Heartland California ===
+Contributors: Hungry Heartland California student team
+Requires at least: 6.7
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 1.3.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+An editorial block theme for Hungry Heartland California, a Fresno State
+student-led journalism and documentary project.
+
+== Description ==
+
+A native WordPress Full Site Editing (block) theme. Everything is built with
+core blocks, templates, template parts, patterns and Global Styles so that
+students and faculty can manage the website without code.
+
+Highlights:
+
+* Editorial homepage with photo or video hero, featured story (Sticky posts),
+  automatic latest stories, reporting categories and multimedia sections.
+* Story archive with category filter, search and pagination; article template
+  with subtitle (from the excerpt), photo credit (from the featured image
+  caption), related stories and previous/next links; optional full-width
+  "Feature story" template.
+* Watch, Listen and Gallery pages that fill automatically from the Video,
+  Audio and Gallery post formats.
+* Our Team page with accessible academic-year tabs (works without JavaScript).
+* "Draft – hidden from visitors" group style for unfinished or unverified sections.
+* Appearance > Site setup: safely creates the starting categories and pages.
+* "Beyond the Stories" social section: Instagram (primary) and TikTok, with the
+  WordPress.com Latest Instagram Posts block when available and a link fallback;
+  TikTok and privacy-enhanced YouTube embeds on the Watch page (no autoplay).
+
+Full documentation is in the project folder: START HERE.md and 04 - Guides.
+
+== Installation ==
+
+1. Appearance > Themes > Add New Theme > Upload Theme, choose the ZIP, Install, Activate.
+2. Appearance > Site setup > Create missing items.
+
+== Frequently Asked Questions ==
+
+= Does changing the theme delete content? =
+
+No. Stories, pages, team members and resources are stored as normal WordPress
+posts and pages. Without this theme the team page shows every academic year
+one after another instead of as tabs.
+
+== Changelog ==
+
+= 1.3.0 =
+* Official TikTok account added (header, footer, homepage, Watch page); Instagram stays primary.
+* New homepage section "Beyond the Stories": Instagram handle, Follow button, live Instagram feed slot
+  (WordPress.com Latest Instagram Posts block) with a clean fallback card; TikTok as secondary link.
+* Watch page: the Fresno State Focus TV video is embedded (privacy-enhanced YouTube, no autoplay)
+  with a plain link caption; official TikTok creator profile embed with link fallback; slot for
+  selected TikTok videos in vertical format.
+* Outside media coverage is labelled as produced by other news organizations.
+
+= 1.2.0 =
+* Homepage hero uses the orange orchard photograph (optimized, 229 KB) with a tuned overlay; the
+  hero photograph is added to the Media Library by Site setup.
+* Real media coverage (The Collegian, Fresno State Focus TV, KFSR) on Home, Watch and Listen.
+
+= 1.1.0 =
+* Official branding: logos in the header, hero, footer and mobile menu; official
+  color palette (#006838, #AA1300, #8DC63F, #E2CBAA); Avenir Next brand typeface
+  (Nunito Sans bundled where Avenir Next is not installed); favicon and site icon;
+  optional animated logo reveal pattern with reduced-motion support.
+
+= 1.0.0 =
+* Initial release.
+
+== Copyright ==
+
+Hungry Heartland California WordPress Theme, Copyright 2026 Hungry Heartland California.
+Hungry Heartland California is distributed under the terms of the GNU GPL.
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+This theme bundles the following third-party resources:
+
+Newsreader font, Copyright 2020 The Newsreader Project Authors
+License: SIL Open Font License, Version 1.1
+Source: https://github.com/productiontype/Newsreader
+
+Nunito Sans font, Copyright 2016 The Nunito Sans Project Authors
+License: SIL Open Font License, Version 1.1
+Source: https://github.com/Fonthausen/NunitoSans
+(Bundled as the web stand-in for the brand typeface Avenir Next, which is a
+commercial font and is not redistributed with this theme.)
+
+Hungry Heartland California logos, emblem and animation in assets/brand/ are the
+project's official brand assets. They are NOT covered by the GPL: all rights are
+reserved by the Hungry Heartland California project. Do not reuse them for other
+projects without permission.
+
+Placeholder illustrations in assets/images/placeholders/ were created for this
+theme (generated by tools/make-placeholders.mjs) and are GPL-licensed.
